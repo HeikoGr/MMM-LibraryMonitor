@@ -2,6 +2,15 @@
 
 All notable changes to this project will be documented in this file.
 
+## [0.8.1](https://github.com/HeikoGr/MMM-LibraryMonitor/compare/v0.8.0...v0.8.1) (2026-11-28)
+
+
+### 🔧 Maintenance
+
+* **deps-dev:** bump @biomejs/biome from 2.6.6 to 2.6.7 in the npm-development group ([#78](https://github.com/HeikoGr/MMM-LibraryMonitor/issues/78)) ([aadb6eb](https://github.com/HeikoGr/MMM-LibraryMonitor/commit/aadb6eb9d43868aac35b732df372dd40634e498a))
+* **deps-dev:** bump @biomejs/biome from 2.6.7 to 2.6.8 in the npm-development group ([#79](https://github.com/HeikoGr/MMM-LibraryMonitor/issues/79)) ([405e981](https://github.com/HeikoGr/MMM-LibraryMonitor/commit/405e98188b7762ac5cdd3e3f0a8061125dd42d2c))
+* **deps:** bump undici to 8.14.0 and @biomejs/biome to 2.6.9 ([#81](https://github.com/HeikoGr/MMM-LibraryMonitor/issues/81)) ([cc1d27e](https://github.com/HeikoGr/MMM-LibraryMonitor/commit/cc1d27e38b969c62e7e72a3ef7d743028893741a))
+
 ## [0.8.0](https://github.com/HeikoGr/MMM-LibraryMonitor/compare/v0.7.9...v0.8.0) (2026-11-15)
 
 
