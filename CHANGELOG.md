@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file.
 
+## [0.8.2](https://github.com/HeikoGr/MMM-LibraryMonitor/compare/v0.8.1...v0.8.2) (2026-12-15)
+
+
+### 🔧 Maintenance
+
+* **deps:** bump undici, tough-cookie and @biomejs/biome and update mmm-shared ([#89](https://github.com/HeikoGr/MMM-LibraryMonitor/issues/89)) ([de02a62](https://github.com/HeikoGr/MMM-LibraryMonitor/commit/de02a62ba1af27ffb0633c8720590b9f1104a617))
+
 ## [0.8.1](https://github.com/HeikoGr/MMM-LibraryMonitor/compare/v0.8.0...v0.8.1) (2026-11-28)
 
 
