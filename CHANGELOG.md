@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file.
 
+## [0.8.3](https://github.com/HeikoGr/MMM-LibraryMonitor/compare/v0.8.2...v0.8.3) (2026-12-15)
+
+
+### 🔧 Maintenance
+
+* **deps:** bump the actions group across 1 directory with 2 updates ([#87](https://github.com/HeikoGr/MMM-LibraryMonitor/issues/87)) ([73906d6](https://github.com/HeikoGr/MMM-LibraryMonitor/commit/73906d69cd2af4398da4cdbf22e4882e7030b1f7))
+
 ## [0.8.2](https://github.com/HeikoGr/MMM-LibraryMonitor/compare/v0.8.1...v0.8.2) (2026-12-15)
 
 
