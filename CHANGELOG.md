@@ -2,6 +2,24 @@
 
 All notable changes to this project will be documented in this file.
 
+## [0.9.0](https://github.com/HeikoGr/MMM-LibraryMonitor/compare/v0.8.3...v0.9.0) (2026-12-26)
+
+
+### 🔌 Features
+
+* add config.schema.json ([#94](https://github.com/HeikoGr/MMM-LibraryMonitor/issues/94)) ([f589364](https://github.com/HeikoGr/MMM-LibraryMonitor/commit/f589364d3caf97288761f8cc6c3c20896b8ba84c))
+
+
+### 🔧 Tooling
+
+* accept the open cheerio advisories until march 2027 ([#97](https://github.com/HeikoGr/MMM-LibraryMonitor/issues/97)) ([18a7ca0](https://github.com/HeikoGr/MMM-LibraryMonitor/commit/18a7ca0fd724389ddf7c74f0c2c865cfc7af3130))
+* run dependabot auto merge on pull_request ([#98](https://github.com/HeikoGr/MMM-LibraryMonitor/issues/98)) ([5d1494b](https://github.com/HeikoGr/MMM-LibraryMonitor/commit/5d1494b44403a77f41ba6d31fbafd3042b4cc510))
+
+
+### 🔧 Maintenance
+
+* **deps:** bump googleapis/release-please-action from 5.0.2 to 5.0.3 in the actions group ([#95](https://github.com/HeikoGr/MMM-LibraryMonitor/issues/95)) ([1d63bbc](https://github.com/HeikoGr/MMM-LibraryMonitor/commit/1d63bbce3d3df9e37a55b631786e10fa9f29868a))
+
 ## [0.8.3](https://github.com/HeikoGr/MMM-LibraryMonitor/compare/v0.8.2...v0.8.3) (2026-12-15)
 
 
