@@ -2,6 +2,18 @@
 
 All notable changes to this project will be documented in this file.
 
+## [0.9.1](https://github.com/HeikoGr/MMM-LibraryMonitor/compare/v0.9.0...v0.9.1) (2026-12-26)
+
+
+### 🧱 Refactoring
+
+* replace cheerio with parse5 ([#100](https://github.com/HeikoGr/MMM-LibraryMonitor/issues/100)) ([9c47e8b](https://github.com/HeikoGr/MMM-LibraryMonitor/commit/9c47e8b9b828aacc09c883ac7cbebf5e633d9bc4))
+
+
+### 📚 Documentation
+
+* use npm ci in the wiki install and update steps ([#101](https://github.com/HeikoGr/MMM-LibraryMonitor/issues/101)) ([101fefa](https://github.com/HeikoGr/MMM-LibraryMonitor/commit/101fefa4e67cd12cf653d484ec4ec6f1d7a0c8b3))
+
 ## [0.9.0](https://github.com/HeikoGr/MMM-LibraryMonitor/compare/v0.8.3...v0.9.0) (2026-12-26)
 
 
