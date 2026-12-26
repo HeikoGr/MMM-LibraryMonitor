@@ -14,17 +14,9 @@ const { spawnSync } = require("node:child_process");
 
 const BLOCKING_SEVERITIES = new Set(["high", "critical"]);
 
-// cheerio 1.2.0 is the latest release and still pins the affected major versions. Forcing the fixed
-// ones through `overrides` breaks its selector engine. All three are denial of service through
-// crafted HTML; the module only parses pages of the library the user configured.
-const CHEERIO_REASON = "cheerio 1.2.0 has no release with the fixed version yet";
-
-// `until` is the last day (UTC) on which the exception applies. Remove entries once cheerio is fixed.
-const EXCEPTIONS = [
-  { id: "GHSA-42h4-gpjh-8xhf", package: "domutils", until: "2027-03-31", reason: CHEERIO_REASON },
-  { id: "GHSA-67qx-9g9r-35qr", package: "domutils", until: "2027-03-31", reason: CHEERIO_REASON },
-  { id: "GHSA-wp8c-jm64-5g84", package: "parse5", until: "2027-03-31", reason: CHEERIO_REASON },
-];
+// Advisories without a released fix: { id: "GHSA-…", package, until: "YYYY-MM-DD", reason }.
+// `until` is the last day (UTC) on which the exception applies. Remove an entry once a fix is out.
+const EXCEPTIONS = [];
 
 /**
  * Sort the blocking advisories of an audit report into accepted and failing ones.
