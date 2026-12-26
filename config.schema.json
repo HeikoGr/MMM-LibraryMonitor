@@ -1,0 +1,165 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "MMM-LibraryMonitor configuration",
+  "description": "The config object of the module entry in MagicMirror's config.js.",
+  "type": "object",
+  "properties": {
+    "libraryConfig": {
+      "$ref": "#/$defs/libraryConfig",
+      "default": null,
+      "description": "Inline OPAC config. Either this or libraryConfigFile is needed, here or in each account."
+    },
+    "libraryConfigFile": {
+      "$ref": "#/$defs/libraryConfigFile",
+      "default": null
+    },
+    "username": { "type": "string", "description": "Card number, for a single account without accounts." },
+    "password": { "type": "string", "description": "Password, for a single account without accounts." },
+    "account": { "$ref": "#/$defs/credentials" },
+    "accounts": {
+      "type": "array",
+      "default": [],
+      "description": "One entry per library card.",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": { "type": "string", "description": "Stable account ID. Default: account-1, account-2, ..." },
+          "label": { "type": "string", "description": "Name shown above the account." },
+          "username": { "type": "string", "description": "Card number." },
+          "password": { "type": "string" },
+          "account": { "$ref": "#/$defs/credentials" },
+          "libraryConfig": { "$ref": "#/$defs/libraryConfig" },
+          "libraryConfigFile": { "$ref": "#/$defs/libraryConfigFile" },
+          "requestTimeout": { "type": "number", "description": "Overrides requestTimeout for this account." }
+        }
+      }
+    },
+    "updateInterval": {
+      "type": "number",
+      "default": 21600000,
+      "description": "Refresh interval in milliseconds. Values below 60000 are raised to 60000."
+    },
+    "updateAnchorHour": {
+      "type": ["number", "null"],
+      "default": 7,
+      "description": "Hour of day the refresh grid is anchored to. null disables anchoring."
+    },
+    "backgroundRefresh": {
+      "type": "boolean",
+      "default": true,
+      "description": "Keep refreshing while the module is hidden (e.g. under MMM-Carousel)."
+    },
+    "quietHours": {
+      "type": ["object", "null"],
+      "default": null,
+      "description": "Optional window without any polling, e.g. { from: \"23:00\", to: \"06:00\" }.",
+      "required": ["from", "to"],
+      "properties": {
+        "from": { "type": ["string", "number"], "description": "Start as \"HH:MM\" or as an hour." },
+        "to": { "type": ["string", "number"], "description": "End as \"HH:MM\" or as an hour." }
+      }
+    },
+    "animationSpeed": {
+      "type": "number",
+      "minimum": 0,
+      "default": 1000,
+      "description": "Fade duration in milliseconds when the display redraws."
+    },
+    "requestTimeout": {
+      "type": "number",
+      "default": 30000,
+      "description": "Timeout of the OPAC requests in milliseconds."
+    },
+    "maxItems": {
+      "type": "number",
+      "default": 10,
+      "description": "Maximum number of loans shown per account; applies separately to reservations."
+    },
+    "showAuthor": { "type": "boolean", "default": false, "description": "Show author information." },
+    "showFormat": { "type": "boolean", "default": true, "description": "Show media group or format." },
+    "showBranch": { "type": "boolean", "default": true, "description": "Show library branch." },
+    "showFees": { "type": "boolean", "default": true, "description": "Show pending fees." },
+    "showValidUntil": { "type": "boolean", "default": true, "description": "Show card validity." },
+    "showNotices": { "type": "boolean", "default": false, "description": "Show account notices from the OPAC page." },
+    "showBookCovers": { "type": "boolean", "default": true, "description": "Show cover images next to each title." },
+    "hideEmptyAccounts": {
+      "type": "boolean",
+      "default": false,
+      "description": "Hide accounts without loans and without errors."
+    },
+    "logLevel": {
+      "type": ["string", "null"],
+      "enum": ["none", "error", "warn", "info", "debug", null],
+      "default": null,
+      "description": "Narrows MagicMirror's global logLevel for this module. Unset means the global level alone."
+    },
+    "dateLocale": {
+      "type": "string",
+      "default": "",
+      "description": "Locale for due dates, e.g. \"de-DE\". Empty follows MagicMirror's locale or language."
+    },
+    "urgencyThresholdDays": {
+      "type": "number",
+      "default": 3,
+      "description": "Highlight items whose deadline is this many days away or closer."
+    },
+    "proxyBookCovers": {
+      "type": "boolean",
+      "default": true,
+      "description": "Load covers through the mirror instead of letting the browser fetch them from the cover supplier."
+    },
+    "maxConcurrentAccounts": {
+      "type": "number",
+      "default": 2,
+      "description": "How many accounts may be fetched at the same time."
+    },
+    "accountStaggerMs": {
+      "type": "number",
+      "default": 250,
+      "description": "Delay in milliseconds between the start of each parallel fetch slot."
+    }
+  },
+  "$defs": {
+    "credentials": {
+      "type": "object",
+      "description": "Nested alternative to username and password.",
+      "properties": {
+        "username": { "type": "string", "description": "Card number." },
+        "password": { "type": "string" }
+      }
+    },
+    "libraryConfigFile": {
+      "type": ["string", "null"],
+      "description": "Path to a JSON file with the OPAC config, absolute or relative to the module folder. libraryConfig takes precedence."
+    },
+    "libraryConfig": {
+      "type": ["object", "null"],
+      "required": ["api", "data"],
+      "properties": {
+        "api": { "type": "string", "enum": ["open"], "description": "Library system: open = OPEN / OCLC OPAC." },
+        "data": {
+          "type": "object",
+          "required": ["baseurl", "urls"],
+          "properties": {
+            "baseurl": { "type": "string", "pattern": "^https?://", "description": "Base URL of the OPAC." },
+            "urls": {
+              "type": "object",
+              "required": ["account"],
+              "properties": {
+                "account": { "type": "string", "description": "Path to the account page, relative to baseurl." }
+              }
+            },
+            "ca": {
+              "type": "string",
+              "description": "Certificate to trust for the OPAC: a PEM string or the path to a PEM file."
+            },
+            "customssl": {
+              "type": "boolean",
+              "description": "Insecure: true switches certificate verification off. Prefer ca."
+            }
+          }
+        }
+      }
+    }
+  }
+}

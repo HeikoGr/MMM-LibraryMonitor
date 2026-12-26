@@ -43,9 +43,10 @@ jobs:
         run: npm ci
 
       # Known vulnerabilities in what runs on the mirror (dev tools excluded), high and critical.
+      # Advisories without an upstream fix are accepted until a date, see scripts/check-audit.js.
       - name: Audit runtime dependencies
         if: matrix.node == '22.22.2'
-        run: npm audit --omit=dev --audit-level=high
+        run: node scripts/check-audit.js
 
       - name: Lint
         run: node --run lint

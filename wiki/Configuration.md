@@ -1,5 +1,8 @@
 # Configuration
 
+All options with type, default and allowed values are also in
+[`config.schema.json`](https://github.com/HeikoGr/MMM-LibraryMonitor/blob/HEAD/config.schema.json) (JSON Schema), for editors and tools.
+
 ## Connection Options
 
 | Option | Description |
