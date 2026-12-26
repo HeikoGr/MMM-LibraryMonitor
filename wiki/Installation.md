@@ -12,7 +12,7 @@
 cd ~/MagicMirror/modules
 git clone https://github.com/HeikoGr/MMM-LibraryMonitor
 cd MMM-LibraryMonitor
-npm install
+npm ci --omit=dev
 ```
 
 Continue with [Quick Start](Quick-Start).
