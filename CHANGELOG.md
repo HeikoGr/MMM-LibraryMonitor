@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file.
 
+## [0.9.2](https://github.com/HeikoGr/MMM-LibraryMonitor/compare/v0.9.1...v0.9.2) (2026-12-27)
+
+
+### 🧱 Refactoring
+
+* **opac:** keep session cookies without external packages ([#104](https://github.com/HeikoGr/MMM-LibraryMonitor/issues/104)) ([f516a66](https://github.com/HeikoGr/MMM-LibraryMonitor/commit/f516a669fab5b8a95d279426248ea0beb23dce4c))
+
 ## [0.9.1](https://github.com/HeikoGr/MMM-LibraryMonitor/compare/v0.9.0...v0.9.1) (2026-12-26)
 
 
