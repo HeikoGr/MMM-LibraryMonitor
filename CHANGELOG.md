@@ -2,6 +2,19 @@
 
 All notable changes to this project will be documented in this file.
 
+## [0.9.3](https://github.com/HeikoGr/MMM-LibraryMonitor/compare/v0.9.2...v0.9.3) (2026-12-28)
+
+
+### 🐛 Fixes
+
+* **opac:** drop unused variable in redirect handling ([#109](https://github.com/HeikoGr/MMM-LibraryMonitor/issues/109)) ([7959d41](https://github.com/HeikoGr/MMM-LibraryMonitor/commit/7959d41f40467b610b32f9efd2de131061b48820))
+
+
+### 🔧 Maintenance
+
+* **deps-dev:** bump @biomejs/biome from 2.6.11 to 2.6.12 in the npm-development group ([#108](https://github.com/HeikoGr/MMM-LibraryMonitor/issues/108)) ([6f9c324](https://github.com/HeikoGr/MMM-LibraryMonitor/commit/6f9c3240d9515927fac73b1c07369f131a4d3f61))
+* **deps:** bump googleapis/release-please-action from 5.0.3 to 5.0.4 in the actions group ([#107](https://github.com/HeikoGr/MMM-LibraryMonitor/issues/107)) ([f6e6ba1](https://github.com/HeikoGr/MMM-LibraryMonitor/commit/f6e6ba18e2719f240c6b67c3bf9547a2fdd55ac6))
+
 ## [0.9.2](https://github.com/HeikoGr/MMM-LibraryMonitor/compare/v0.9.1...v0.9.2) (2026-12-27)
 
 

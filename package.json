@@ -1,6 +1,6 @@
 {
   "name": "mmm-librarymonitor",
-  "version": "0.9.2",
+  "version": "0.9.3",
   "private": true,
   "description": "MagicMirror module to display borrowed media and due dates from library OPAC accounts.",
   "keywords": [
@@ -43,6 +43,6 @@
     "undici": "^8.14.1"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.6.11"
+    "@biomejs/biome": "^2.6.12"
   }
 }
